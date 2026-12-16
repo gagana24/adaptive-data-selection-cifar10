@@ -1,0 +1,7 @@
+data/
+__pycache__/
+*.pyc
+results/figures/
+results/cache/partial_*.pkl
+report_figures/
+smoke/

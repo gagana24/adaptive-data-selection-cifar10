@@ -1,0 +1,76 @@
+{
+ "T_sensitivity": [
+  {
+   "T": 1,
+   "spearman_vs_T100": NaN,
+   "top500_overlap_vs_T100": 0.114,
+   "seconds": 3.2405943870544434
+  },
+  {
+   "T": 2,
+   "spearman_vs_T100": 0.4047351343334053,
+   "top500_overlap_vs_T100": 0.284,
+   "seconds": 6.2752227783203125
+  },
+  {
+   "T": 5,
+   "spearman_vs_T100": 0.6312525000020999,
+   "top500_overlap_vs_T100": 0.47,
+   "seconds": 13.009369134902954
+  },
+  {
+   "T": 10,
+   "spearman_vs_T100": 0.7524964604678582,
+   "top500_overlap_vs_T100": 0.586,
+   "seconds": 60.31960988044739
+  },
+  {
+   "T": 20,
+   "spearman_vs_T100": 0.8371332430853298,
+   "top500_overlap_vs_T100": 0.666,
+   "seconds": 108.90925073623657
+  },
+  {
+   "T": 50,
+   "spearman_vs_T100": 0.9058057495122298,
+   "top500_overlap_vs_T100": 0.76,
+   "seconds": 244.37314128875732
+  }
+ ],
+ "T100_seconds": 293.47220969200134,
+ "top500_overlap_entropy_bald": 0.136,
+ "spearman_entropy_bald": 0.34644209043368357,
+ "entropy_top_model_error_rate": 0.722,
+ "entropy_top_minority_share": 0.79,
+ "entropy_top_mean_expected_entropy": 1.8778234720230103,
+ "bald_top_model_error_rate": 0.504,
+ "bald_top_minority_share": 0.734,
+ "bald_top_mean_expected_entropy": 1.2010871171951294,
+ "top500_true_class_hist": {
+  "entropy": [
+   20,
+   51,
+   41,
+   113,
+   18,
+   80,
+   9,
+   85,
+   17,
+   66
+  ],
+  "bald": [
+   39,
+   113,
+   18,
+   51,
+   20,
+   54,
+   18,
+   75,
+   38,
+   74
+  ]
+ },
+ "candidate_model_error_rate": 0.5106
+}

@@ -1,0 +1,6 @@
+{
+  "note": "Random, 2,500 labels, same labeled sets and init seeds; only the 4-image last batch dropped. Produced by check_bn_artifact.py.",
+  "seed0": {"as_run": 62.92, "tiny_batch_dropped": 65.70},
+  "seed1": {"as_run": 61.14, "tiny_batch_dropped": 65.12},
+  "leftover_batch_size": {"1000": 40, "1500": 28, "2000": 16, "2500": 4, "3000": 56, "3500": 44}
+}
